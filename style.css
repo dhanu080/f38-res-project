@@ -1,0 +1,175 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.hero {
+  background: url(images/index\ image.avif) no-repeat center center/cover;
+  height: 100vh;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.nav-hover {
+  color: rgba(255, 255, 255, 0.806) !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  font-size: 16px; 
+  text-decoration: none !important;
+  transition: color 0.3s ease;
+}
+
+.nav-hover:hover {
+  color: #ea5b23e7 !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  border: none !important;
+  font-size: 18px;
+}
+
+.card {
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  min-height: 380px;
+  height:100%;
+  
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background-color: rgba(128, 128, 128, 0.63);
+  
+}
+.card-img-top{
+    height:200px;
+    object-fit:cover;
+}
+.col-md-4{
+    display: flex;
+}
+
+.card-body{
+    flex-grow: 1;
+}
+
+.service-card {
+      height: 180px;
+      background-color: rgba(103, 191, 225, 0.735);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    
+
+.custom-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  height: 100%;
+}
+.custom-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.icon-box {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+.custom-card h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.custom-card p {
+  color: #555;
+  font-size: 15px;
+}
+
+.contact-page {
+  background: url("images/contact\ page.jpg") no-repeat center center;
+  background-size: cover;
+  padding: 80px 0;
+  position: relative;
+  z-index: 1;
+}
+
+
+.contact-page::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(255, 255, 255, 0.85); /* optional white layer for text clarity */
+  z-index: -1;
+}
+
+.service-page{
+  background: url(images/hotel\ image.jpg) no-repeat center center;
+  background-size: cover;
+  padding:80px 0;
+  position:relative;
+  z-index: 1;
+}
+
+.about-page{
+  background: url("images/about\ background.jpg") no-repeat center center;
+  background-size: cover;
+  padding: 80px 0;
+  position: relative;
+  z-index: 1;
+}
+
+
+ body {
+      background: linear-gradient( #fff);
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .contact-box {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      padding: 40px;
+      margin-top: 50px;
+    }
+    .contact-info h5 {
+      font-weight: bold;
+      margin-top: 20px;
+    }
+    .contact-info i {
+      color: #d3460edf;
+      margin-right: 10px;
+    }
+    .form-control {
+      border-radius: 10px;
+    }
+    .btn-custom {
+     background-color: #d3460edf;
+      color: white;
+      border-radius: 10px;
+      padding: 10px 25px;
+    }
+    .btn-custom:hover {
+      background-color: #d3460edf;
+    }
+
+
+/* footer {
+  font-size: 0.9rem;
+  
+  
+} */
+
+footer {
+  font-size: 14px;
+  background-color: #222;
+  color: #fff;
+}
